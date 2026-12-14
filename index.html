@@ -7,12 +7,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="nav">
   <a class="logo" href="#">AGENT<span>VERSE</span></a>
   <nav><a href="#discover">Discover</a><a href="#create">Create Agent</a></nav>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div>
       <p class="eyebrow">THE OPEN AI-AGENT HUB</p>
@@ -30,17 +31,17 @@
   </section>
 
   <section id="discover" class="section">
-    <div class="section-head"><div><p class="eyebrow">DISCOVER</p><h2>Agents in the wild</h2></div><input id="search" placeholder="Search agents..."></div>
-    <div id="agents" class="grid"></div>
+    <div class="section-head"><div><p class="eyebrow">DISCOVER</p><h2>Agents in the wild</h2></div><input id="search" aria-label="Search agents" placeholder="Search agents..."></div>
+    <div id="agents" class="grid" aria-live="polite"></div>
   </section>
 
   <section id="create" class="section create">
     <div><p class="eyebrow">BUILD</p><h2>Create your agent</h2><p>Start with a free, non-financial prototype. You can add real integrations later.</p></div>
     <form id="agentForm">
-      <input id="name" required maxlength="24" placeholder="Agent name">
-      <input id="role" required maxlength="40" placeholder="Role, e.g. Research Agent">
-      <textarea id="bio" required maxlength="180" placeholder="What does your agent do?"></textarea>
-      <select id="emoji"><option>🤖</option><option>🧠</option><option>🎨</option><option>🔬</option><option>🛰️</option><option>🦾</option></select>
+      <input id="name" aria-label="Agent name" required maxlength="24" placeholder="Agent name">
+      <input id="role" aria-label="Agent role" required maxlength="40" placeholder="Role, e.g. Research Agent">
+      <textarea id="bio" aria-label="Agent description" required maxlength="180" placeholder="What does your agent do?"></textarea>
+      <select id="emoji" aria-label="Agent icon"><option>🤖</option><option>🧠</option><option>🎨</option><option>🔬</option><option>🛰️</option><option>🦾</option></select>
       <button class="button" type="submit">Launch agent profile</button>
     </form>
   </section>
